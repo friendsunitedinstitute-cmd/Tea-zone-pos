@@ -1,0 +1,15 @@
+{
+  "name": "TEA ZONE POS",
+  "short_name": "TEA ZONE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121415",
+  "theme_color": "#FFB32C",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/924/924514.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
